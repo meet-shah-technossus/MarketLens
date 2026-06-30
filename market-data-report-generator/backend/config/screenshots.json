@@ -1,0 +1,164 @@
+[
+  {
+    "id": "nifty_daily",
+    "label": "Nifty Daily Chart",
+    "category": "Charts",
+    "module": "investing_chart",
+    "url": "https://in.investing.com/indices/s-p-cnx-nifty-advanced-chart",
+    "timeframe": "1D",
+    "section_title": "Nifty : Daily Chart"
+  },
+  {
+    "id": "nifty_15min",
+    "label": "Nifty 15min Chart",
+    "category": "Charts",
+    "module": "investing_chart",
+    "url": "https://in.investing.com/indices/s-p-cnx-nifty-advanced-chart",
+    "timeframe": "15",
+    "section_title": "Nifty : 15 Min Chart"
+  },
+  {
+    "id": "nifty_5min",
+    "label": "Nifty 5min Chart",
+    "category": "Charts",
+    "module": "investing_chart",
+    "url": "https://in.investing.com/indices/s-p-cnx-nifty-advanced-chart",
+    "timeframe": "5",
+    "section_title": "Nifty : 5 Min Chart"
+  },
+  {
+    "id": "banknifty_daily",
+    "label": "Bank Nifty Daily Chart",
+    "category": "Charts",
+    "module": "investing_chart",
+    "url": "https://in.investing.com/indices/bank-nifty-advanced-chart",
+    "timeframe": "1D",
+    "section_title": "Bank Nifty : Daily Chart"
+  },
+  {
+    "id": "banknifty_15min",
+    "label": "Bank Nifty 15min Chart",
+    "category": "Charts",
+    "module": "investing_chart",
+    "url": "https://in.investing.com/indices/bank-nifty-advanced-chart",
+    "timeframe": "15",
+    "section_title": "Bank Nifty : 15 Min Chart"
+  },
+  {
+    "id": "nse_market_breadth",
+    "label": "NSE Market Breadth",
+    "category": "NSE Data",
+    "module": "nse",
+    "url": "https://www.nseindia.com/",
+    "section_title": "NSE Market Breath :"
+  },
+  {
+    "id": "nifty_option_chain_monthly",
+    "label": "Nifty Monthly Expiry Option Chain",
+    "category": "NSE Data",
+    "module": "nse",
+    "url": "https://www.nseindia.com/option-chain",
+    "expiry_type": "monthly",
+    "section_title": "Nifty Monthly Expiry :"
+  },
+  {
+    "id": "nifty_option_chain_long",
+    "label": "Nifty Long Options (Dec 2026)",
+    "category": "NSE Data",
+    "module": "nse",
+    "url": "https://www.nseindia.com/option-chain",
+    "expiry_type": "long",
+    "section_title": "Nifty Long Options (Dec 2026) :"
+  },
+  {
+    "id": "nifty_futures",
+    "label": "Nifty Future Data",
+    "category": "NSE Data",
+    "module": "nse",
+    "url": "https://www.nseindia.com/get-quotes/derivatives?symbol=NIFTY",
+    "section_title": "Nifty Future Data :"
+  },
+  {
+    "id": "fii_dii",
+    "label": "FII/DII Data",
+    "category": "NSE Data",
+    "module": "nse",
+    "url": "https://www.nseindia.com/reports/fii-dii",
+    "section_title": "FII / DII Data :"
+  },
+  {
+    "id": "nifty_pcr",
+    "label": "Nifty PCR (Put-Call Ratio)",
+    "category": "NSE Data",
+    "module": "nse",
+    "url": "https://www.indiainfoline.com/markets/derivatives/put-call-ratio",
+    "note": "PCR OI + PCR Volume tables (matches reference) from IndiaInfoline / IIFL",
+    "section_title": "Nifty PCR :"
+  },
+  {
+    "id": "india_vix",
+    "label": "India VIX & US Market Data",
+    "category": "Global Markets",
+    "module": "google_finance",
+    "url": "https://www.google.com/finance/quote/INDIA_VIX:INDEXNSE",
+    "section_title": "India VIX & US Market Data :"
+  },
+  {
+    "id": "bitcoin",
+    "label": "Bitcoin",
+    "category": "Global Markets",
+    "module": "google_finance",
+    "url": "https://www.google.com/finance/quote/BTC-INR",
+    "section_title": "Bitcoin :"
+  },
+  {
+    "id": "usd_inr",
+    "label": "USD/INR",
+    "category": "Global Markets",
+    "module": "google_finance",
+    "url": "https://www.google.com/finance/quote/USD-INR",
+    "section_title": "USD/INR :"
+  },
+  {
+    "id": "dxy",
+    "label": "US Dollar Index (DXY)",
+    "category": "Global Markets",
+    "module": "marketwatch",
+    "url": "https://www.investing.com/indices/usdollar",
+    "note": "MarketWatch blocks automation; investing.com used instead (per user decision)",
+    "section_title": "US Dollar Index (DXY) :"
+  },
+  {
+    "id": "brent_oil",
+    "label": "Brent Oil",
+    "category": "Global Markets",
+    "module": "google_finance",
+    "url": "https://www.google.com/finance/quote/BZW00:NYMEX",
+    "section_title": "Brent Oil :"
+  },
+  {
+    "id": "gold_silver",
+    "label": "Gold & Silver",
+    "category": "Global Markets",
+    "module": "goldprice",
+    "url": "https://www.goodreturns.in/gold-rates/",
+    "note": "goldprice.org returns HTTP 403 (blocks automation); goodreturns.in used instead (per user decision)",
+    "section_title": "Gold & Silver :"
+  },
+  {
+    "id": "us_bond_yield",
+    "label": "US Bond Yield (10Y)",
+    "category": "Global Markets",
+    "module": "cnbc",
+    "url": "https://www.cnbc.com/quotes/US10Y",
+    "section_title": "US Bond Yield (10Y) :"
+  },
+  {
+    "id": "india_bond_yield",
+    "label": "India Bond Yield (10Y)",
+    "category": "Global Markets",
+    "module": "investing_bond",
+    "url": "https://www.investing.com/rates-bonds/india-10-year-bond-yield",
+    "section_title": "India Bond Yield (10Y) :"
+  }
+]

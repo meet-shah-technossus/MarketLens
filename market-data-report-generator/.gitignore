@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+output/
+screenshots/
+*.docx
+*.pdf
+.DS_Store
+node_modules/
